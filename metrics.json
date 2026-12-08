@@ -1,0 +1,33 @@
+{
+  "roc_auc": 0.7606498571088354,
+  "average_precision": 0.39422046120008414,
+  "test_prevalence": 0.13866666666666666,
+  "test_size": 750,
+  "classification_report": {
+    "0": {
+      "precision": 0.8706199460916442,
+      "recall": 1.0,
+      "f1-score": 0.930835734870317,
+      "support": 646.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 0.07692307692307693,
+      "f1-score": 0.14285714285714285,
+      "support": 104.0
+    },
+    "accuracy": 0.872,
+    "macro avg": {
+      "precision": 0.9353099730458221,
+      "recall": 0.5384615384615384,
+      "f1-score": 0.53684643886373,
+      "support": 750.0
+    },
+    "weighted avg": {
+      "precision": 0.8885606469002695,
+      "recall": 0.872,
+      "f1-score": 0.8215693701111569,
+      "support": 750.0
+    }
+  }
+}
